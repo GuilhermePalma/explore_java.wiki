@@ -1,4 +1,4 @@
-- BEGINNER
+- Iniciante
   - Java
     - [[JAVA] COLLECTIONS](https://github.com/GuilhermePalma/explore_java/wiki/A_BEGINNER-%5BJAVA%5D---COLLECTIONS)
     - [[JAVA] CONCURRENCY](https://github.com/GuilhermePalma/explore_java/wiki/A_BEGINNER-%5BJAVA%5D---CONCURRENCY)
@@ -12,7 +12,17 @@
     - [[SPRING BOOT] INTRODUCAO](https://github.com/GuilhermePalma/explore_java/wiki/A_BEGINNER-%5BSPRING-BOOT%5D---INTRODUCAO)
     - [[SPRING BOOT] INTRODUCAO REST](https://github.com/GuilhermePalma/explore_java/wiki/A_BEGINNER-%5BSPRING-BOOT%5D---INTRODUCAO-REST)
     - [[SPRING BOOT] INTRODUCAO WEB](https://github.com/GuilhermePalma/explore_java/wiki/A_BEGINNER-%5BSPRING-BOOT%5D---INTRODUCAO-WEB)
-
-
-
-
+- Intermediario
+  - Java
+    - [[JAVA] JPA](https://github.com/GuilhermePalma/explore_java/wiki/B_INTERMEDIARY-%5BJAVA%5D---JPA)
+    - [[JAVA] MODULE](https://github.com/GuilhermePalma/explore_java/wiki/B_INTERMEDIARY-%5BJAVA%5D---MODULE)
+  - NoSQL
+    - [[NoSQL] AGGREGATES](https://github.com/GuilhermePalma/explore_java/wiki/B_INTERMEDIARY-%5BNoSQL%5D---AGGREGATES)
+  - Spring Boot
+    - [[SPRING BOOT] MVC](https://github.com/GuilhermePalma/explore_java/wiki/B_INTERMEDIARY-%5BSPRING-BOOT%5D---MVC)
+    - [[SPRING BOOT] STREAM](https://github.com/GuilhermePalma/explore_java/wiki/B_INTERMEDIARY-%5BSPRING-BOOT%5D---STREAM)
+- Avançado
+  - Spring Boot
+    - [[SPRING BOOT] MESSAGE DRIVEN](https://github.com/GuilhermePalma/explore_java/wiki/C_ADVANCED-%5BSPRING-BOOT%5D---MESSAGE-DRIVEN)
+    - [WIP [SPRING BOOT] AXON FRAMEWORK](https://github.com/GuilhermePalma/explore_java/wiki/WIP-C_ADVANCED-%5BSPRING-BOOT%5D---AXON-FRAMEWORK)
+    - [WIP [SPRING BOOT] KAFKA](https://github.com/GuilhermePalma/explore_java/wiki/WIP-C_ADVANCED-%5BSPRING-BOOT%5D---KAFKA)
