@@ -1,1 +1,1 @@
-- [[A_BEGINNER [JAVA] COLLECTIONS]]
+[A_BEGINNER [JAVA] COLLECTIONS](https://github.com/GuilhermePalma/explore_java/wiki/A_BEGINNER-%5BJAVA%5D---COLLECTIONS)
